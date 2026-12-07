@@ -118,3 +118,4 @@ You can either copy `config.default.ini` to `config.ini` and adjust its properti
 * https://github.com/Pulse-Eight/libcec/blob/master/include/cec.h
 * https://github.com/Pulse-Eight/libcec/blob/master/src/pyCecClient/pyCecClient.py
 * https://github.com/ballle98/cec-lirc
+* https://www.avsforum.com/attachments/hdmi-cec-v1-3a-specifications-pdf.2579760/
